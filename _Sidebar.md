@@ -1,5 +1,6 @@
 ## 模板建置
 
+- [套件說明（Packages）](https://github.com/Hsins/NTU-Thesis-Template/wiki/%E5%A5%97%E4%BB%B6%E8%AA%AA%E6%98%8E%EF%BC%88Packages%EF%BC%89)
 - [參考資料（References）](https://github.com/Hsins/NTU-Thesis-Template/wiki/%E5%8F%83%E8%80%83%E8%B3%87%E6%96%99%EF%BC%88References%EF%BC%89)
 
 ## 新手入門
