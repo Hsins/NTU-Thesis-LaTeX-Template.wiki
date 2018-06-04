@@ -6,4 +6,4 @@
 
 ## 新手入門
 
-- [環境建置（Setup）]()
+- [環境建置（Setup）](https://github.com/Hsins/NTU-Thesis-Template/wiki/%E7%92%B0%E5%A2%83%E5%BB%BA%E7%BD%AE%EF%BC%88Setup%EF%BC%89)
