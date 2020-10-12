@@ -1,3 +1,9 @@
+<br>
+<p align='center'>
+<img src='https://i.imgur.com/ywtAIOq.png' width='70'/>
+</p>
+<br>
+
 ## 模板建置
 
 - [套件說明（Packages）](https://github.com/Hsins/NTU-Thesis-Template/wiki/%E5%A5%97%E4%BB%B6%E8%AA%AA%E6%98%8E%EF%BC%88Packages%EF%BC%89)
