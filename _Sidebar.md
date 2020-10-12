@@ -2,7 +2,6 @@
 <p align='center'>
 <img src='https://i.imgur.com/x2M158J.png' width='100'/>
 </p>
-<br>
 
 ## 模板建置
 
