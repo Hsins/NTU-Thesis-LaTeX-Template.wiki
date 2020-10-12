@@ -1,6 +1,6 @@
 <br>
 <p align='center'>
-<img src='https://i.imgur.com/ywtAIOq.png' width='70'/>
+<img src='https://i.imgur.com/x2M158J.png' width='100'/>
 </p>
 <br>
 
